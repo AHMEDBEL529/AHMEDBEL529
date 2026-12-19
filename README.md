@@ -144,7 +144,7 @@ Real-time HTTP log ingestion using **Scala + Spark Structured Streaming** into *
 | --- | --- | --- |
 | [real-time-tweets-analysis](https://github.com/AHMEDBEL529/real-time-tweets-analysis) | Real-time tweet sentiment analysis streaming pipeline using Kafka, Spark Structured Streaming & Spark NLP | `Kafka` · `PySpark` · `Spark NLP` |
 | [entity-level-sentiment-analysis](https://github.com/AHMEDBEL529/entity-level-sentiment-analysis) | Entity-level sentiment analysis combining SpanMarker NER and zero-shot Hugging Face transformers | `Python` · `Hugging Face` · `SpanMarker` |
-| [setting_up_es_cluster_using_ansible](https://github.com/AHMEDBEL529/setting_up_es_cluster_using_ansible) | Automated multi-node Elasticsearch cluster provisioning (1 master + 2 data nodes) using Ansible | `Ansible` · `Elasticsearch` |
+| [es-cluster-ansible](https://github.com/AHMEDBEL529/es-cluster-ansible) | Automated multi-node Elasticsearch cluster provisioning (1 master + 2 data nodes) using Ansible | `Ansible` · `Elasticsearch` |
 | [ec2-access-s3-tf](https://github.com/AHMEDBEL529/ec2-access-s3-tf) | Terraform IaC provisioning an AWS EC2 instance with IAM instance-profile access to S3 | `Terraform` · `AWS EC2` · `IAM` · `S3` |
 
 </details>
