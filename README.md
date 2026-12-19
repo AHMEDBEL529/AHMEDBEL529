@@ -10,6 +10,7 @@
 
 <!-- Social & Links -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-belgani/)
+[![Medium](https://img.shields.io/badge/Medium-1A1B27?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ahmedbelgani)
 [![Credly](https://img.shields.io/badge/Credly%20(7%20Certs)-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/ahmed-belgani/badges)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:belgani.ahmed01@gmail.com)
 
