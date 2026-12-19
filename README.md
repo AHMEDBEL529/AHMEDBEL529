@@ -1,85 +1,161 @@
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hi 👋, I'm BELGANI Ahmed</h1></summary>
-  </ul>
+<div align="center">
+
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:2A2E45,100:38BDF8&height=200&section=header&text=Ahmed%20Belgani&fontSize=50&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Ahmed Belgani Header" />
+
+<!-- Animated Typing Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+%26+Data+Engineer;Lakehouse+%E2%80%A2+MLOps+%E2%80%A2+Streaming+Pipelines;Cloud-Native+Data+%26+Generative+AI+Systems" alt="Typing SVG" />
+
+<br />
+
+<!-- Social & Links -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-belgani/)
+[![Credly](https://img.shields.io/badge/Credly%20(7%20Certs)-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/ahmed-belgani/badges)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:belgani.ahmed01@gmail.com)
+
 </div>
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Data Engineering & Cloud Technology Enthusiast</h2></summary>
-  </ul>
+
+---
+
+### `whoami.yml`
+
+```yaml
+name: Ahmed Belgani
+role: AI & Data Engineer
+location: Casablanca, Morocco
+
+focus:
+  - Lakehouse & Distributed Data Engineering (Spark, BigQuery, Databricks, Snowflake)
+  - End-to-End MLOps & Applied ML (MLflow, LightGBM, XGBoost, Drift Monitoring)
+  - Generative AI & NLP Systems (RAG, LLMs, LangChain, Hugging Face)
+  - Cloud & Infrastructure as Code (GCP, AWS, Terraform, AWS CDK, Docker, Ansible)
+
+certifications: 7x Cloud, Data & AI Certified
+open_to: Technical collaborations, open-source, and data/AI discussions
+```
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,scala,java,bash,gcp,aws,azure,kafka,terraform,docker,ansible,git,postgres,mysql,linux,tensorflow&theme=dark&perline=8" alt="Core Tech Icons" />
+
+<br /><br />
+
+![Databricks](https://img.shields.io/badge/Databricks-1A1B27?style=for-the-badge&logo=databricks&logoColor=FF3621)
+![Snowflake](https://img.shields.io/badge/Snowflake-1A1B27?style=for-the-badge&logo=snowflake&logoColor=29B5E8)
+![BigQuery](https://img.shields.io/badge/BigQuery-1A1B27?style=for-the-badge&logo=googlebigquery&logoColor=4285F4)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-1A1B27?style=for-the-badge&logo=apachespark&logoColor=E25A1C)
+![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-1A1B27?style=for-the-badge&logo=apache&logoColor=38BDF8)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-1A1B27?style=for-the-badge&logo=databricks&logoColor=00ADD8)
+![Airflow](https://img.shields.io/badge/Airflow-1A1B27?style=for-the-badge&logo=apacheairflow&logoColor=017CEE)
+![Dataform](https://img.shields.io/badge/Dataform-1A1B27?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![dbt](https://img.shields.io/badge/dbt-1A1B27?style=for-the-badge&logo=dbt&logoColor=FF694B)
+![MLflow](https://img.shields.io/badge/MLflow-1A1B27?style=for-the-badge&logo=mlflow&logoColor=0194E2)
+![LangChain](https://img.shields.io/badge/LangChain-1A1B27?style=for-the-badge&logo=langchain&logoColor=38BDF8)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1A1B27?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+
 </div>
 
-![Profile Views](https://komarev.com/ghpvc/?username=AHMEDBEL529&color=brightgreen)
+---
 
+### Verified Certifications
 
-<!--Intro start-->
-- 🔭 I’m a Data Engineer with experience in technologies like Spark, Kafka, Databricks, and Elasticsearch.
-- 🌱 Currently, I'm diving deeper into real-time data processing and cloud solutions.
-- ☁️ My interests lie in cloud computing, and I've worked with platforms like GCP, AWS.
-- 📝 While I haven't mentioned articles, do reach out if you'd like insights or collaboration on data projects.
-- 💬 Ask me about Spark Streaming, Kafka, Databricks, Python scripting, or Elasticsearch.
-- 📫 Feel free to reach me out at belgani.ahmed01@gmail.com.
-- 🏠 Open to collaborations and being part of tech communities!
-<!--Intro end-->
+| Provider | Credentials |
+| --- | --- |
+| **Google Cloud** | Professional Data Engineer · Associate Data Practitioner |
+| **AWS** | Certified Machine Learning – Specialty · Certified Data Engineer – Associate |
+| **Databricks** | Certified Data Engineer Associate |
+| **HashiCorp** | Certified: Terraform Associate (003) |
+| **Anthropic** | Claude Certified Architect – Foundations |
 
-<!--- stats & Trophy (start) -->
-<p align="center">
-  <!--- stats (start) -->
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=AHMEDBEL529&theme=dark&show_icons=true&count_private=true" />
-  <br></br>
-  <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=AHMEDBEL529&theme=dark&hide_border=false" /> 
+<p align="right"><sub><a href="https://www.credly.com/users/ahmed-belgani/badges">Verify all 7 badges on Credly →</a></sub></p>
+
+---
+
+### Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [gcp-streaming-with-dataflow-pub-sub](https://github.com/AHMEDBEL529/gcp-streaming-with-dataflow-pub-sub)
+Real-time **Pub/Sub → Cloud Dataflow (Apache Beam) → GCS** streaming pipeline with automated **Terraform** infrastructure.
+
+`GCP` · `Terraform` · `Apache Beam` · `Python`
+
 </td>
-<td width="50%" align="center">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=AHMEDBEL529&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
+<td width="50%" valign="top">
+
+#### [remote-spark-job-with-airflow-demo](https://github.com/AHMEDBEL529/remote-spark-job-with-airflow-demo)
+One-click **Apache Airflow (Astro CLI)** + remote **Spark 3.5** cluster submitting PySpark jobs via `SSHOperator` in Docker / Codespaces.
+
+`Airflow` · `PySpark` · `Docker` · `Codespaces`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [talk-to-db](https://github.com/AHMEDBEL529/talk-to-db)
+Natural-language-to-SQL CLI powered by **LangChain** & **Azure OpenAI**, backed by an **AWS RDS MySQL** instance via **AWS CDK**.
+
+`AWS CDK` · `LangChain` · `Azure OpenAI` · `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+#### [dbt-test-using-natural-language](https://github.com/AHMEDBEL529/dbt-test-using-natural-language)
+Modular **dbt Core** analytics project over MySQL with automated DB provisioning and optional **GCP BigQuery** Terraform IaC.
+
+`dbt` · `SQL` · `MySQL` · `Terraform`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [VideoClassificationApp](https://github.com/AHMEDBEL529/VideoClassificationApp)
+Interactive **Streamlit** web app deploying a **ConvLSTM (CNN + LSTM)** deep learning model for video action recognition.
+
+`Python` · `TensorFlow` · `OpenCV` · `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+#### [logs-real-time-processing-spark-streaming](https://github.com/AHMEDBEL529/logs-real-time-processing-spark-streaming)
+Real-time HTTP log ingestion using **Scala + Spark Structured Streaming** into **Elasticsearch** with live **Kibana** dashboards.
+
+`Scala` · `Spark Streaming` · `Elasticsearch` · `Kibana`
+
 </td>
 </tr>
 </table>
-<!--- stats (end) -->
 
-<!--- trophy (start) -->
-<div align=center>
-  <a href="https://github.com/ryo-ma/github-profile-trophy" title="Go to Source">
-      <img align="center" width=84% src="https://github-profile-trophy.vercel.app/?username=AHMEDBEL529&theme=nord&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="TROPHY" />
-  </a>
-</div>
-<!--- trophy (end) -->
+<details>
+<summary><b>More Public Projects (4)</b></summary>
 
-</p>        
-<!--- stats (end) -->
+<br />
 
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Technologies That I Know👨🏻‍💻</h2></summary>
-  </ul>
-</div>
+| Project | Description | Stack |
+| --- | --- | --- |
+| [real-time-tweets-analysis](https://github.com/AHMEDBEL529/real-time-tweets-analysis) | Real-time tweet sentiment analysis streaming pipeline using Kafka, Spark Structured Streaming & Spark NLP | `Kafka` · `PySpark` · `Spark NLP` |
+| [entity-level-sentiment-analysis](https://github.com/AHMEDBEL529/entity-level-sentiment-analysis) | Entity-level sentiment analysis combining SpanMarker NER and zero-shot Hugging Face transformers | `Python` · `Hugging Face` · `SpanMarker` |
+| [setting_up_es_cluster_using_ansible](https://github.com/AHMEDBEL529/setting_up_es_cluster_using_ansible) | Automated multi-node Elasticsearch cluster provisioning (1 master + 2 data nodes) using Ansible | `Ansible` · `Elasticsearch` |
+| [ec2-access-s3-tf](https://github.com/AHMEDBEL529/ec2-access-s3-tf) | Terraform IaC provisioning an AWS EC2 instance with IAM instance-profile access to S3 | `Terraform` · `AWS EC2` · `IAM` · `S3` |
 
-<!--tech stack icons-->
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=gcp,aws,python,bash,docker,mongodb,scala,ansible,vmware&perline=14" />
-  </a>
-</p>
+</details>
 
+---
 
+### Contribution Activity
 
-<!-- Connect with me -->
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Connect With Me🤝</h2></summary>
-  </ul>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/api?username=AHMEDBEL529&bg_color=1A1B27&color=94A3B8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&custom_title=GitHub%20Activity%20Graph" width="100%" alt="GitHub Activity Graph" />
 </div>
 
-<!--icons and links-->
-<p align="center">
-<a href="https://www.linkedin.com/in/ahmed-belgani/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
-</p>
-
-
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:2A2E45,100:1A1B27&height=90&section=footer" width="100%" alt="Footer Banner" />
+</div>
