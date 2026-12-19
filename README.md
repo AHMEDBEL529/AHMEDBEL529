@@ -151,10 +151,10 @@ Real-time HTTP log ingestion using **Scala + Spark Structured Streaming** into *
 
 ---
 
-### Contribution Activity
+### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/api?username=AHMEDBEL529&bg_color=1A1B27&color=94A3B8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&custom_title=GitHub%20Activity%20Graph" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=AHMEDBEL529&background=1A1B27&border=1A1B27&stroke=2A2E45&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
 <div align="center">
